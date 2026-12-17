@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tmp
+docs/benchmark/_*
+docs/benchmark/_streamlit.log
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.streamlit/secrets.toml

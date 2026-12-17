@@ -1,0 +1,104 @@
+{
+  "server": {
+    "product_version": "16.0.1000.6",
+    "edition": "Developer Edition (64-bit)",
+    "version_string": "Microsoft SQL Server 2022 (RTM) - 16.0.1000.6 (X64)",
+    "cpu_count": 16,
+    "memory_mb": 16104,
+    "db_sizes_mb": {
+      "AtelierDB_Isis_data": 500,
+      "AtelierDB_Isis_log": 450,
+      "AtelierDWH": 136,
+      "AtelierDWH_log": 968
+    }
+  },
+  "warm_runs": 15,
+  "cold_runs": 3,
+  "equality": {
+    "Q1_weekly_revenue": {
+      "oltp_equals_dwh": true,
+      "dwh_equals_mart": true,
+      "rows": {
+        "oltp": 28,
+        "dwh": 28,
+        "mart": 28
+      }
+    },
+    "Q2_revenue_by_service": {
+      "oltp_equals_dwh": true,
+      "dwh_equals_mart": true,
+      "rows": {
+        "oltp": 5,
+        "dwh": 5,
+        "mart": 5
+      }
+    },
+    "Q3_status_distribution": {
+      "oltp_equals_dwh": true,
+      "dwh_equals_mart": true,
+      "rows": {
+        "oltp": 5,
+        "dwh": 5,
+        "mart": 5
+      }
+    },
+    "Q4_executor_efficiency": {
+      "oltp_equals_dwh": true,
+      "dwh_equals_mart": true,
+      "rows": {
+        "oltp": 3000,
+        "dwh": 3000,
+        "mart": 3000
+      }
+    },
+    "Q5_rating_by_service": {
+      "oltp_equals_dwh": true,
+      "dwh_equals_mart": true,
+      "rows": {
+        "oltp": 5,
+        "dwh": 5,
+        "mart": 5
+      }
+    },
+    "Q6_monthly_revenue": {
+      "oltp_equals_dwh": true,
+      "dwh_equals_mart": true,
+      "rows": {
+        "oltp": 7,
+        "dwh": 7,
+        "mart": 7
+      }
+    },
+    "Q7_kpi_summary": {
+      "oltp_equals_dwh": true,
+      "dwh_equals_mart": true,
+      "rows": {
+        "oltp": 1,
+        "dwh": 1,
+        "mart": 1
+      }
+    }
+  },
+  "etl_batches": [
+    {
+      "batch_id": 12,
+      "mode": "FULL",
+      "reload_days": 14,
+      "started_at": "2026-12-15 01:37:27.765000",
+      "finished_at": "2026-12-15 01:37:54.117000",
+      "status": "OK",
+      "duration_ms": 26352,
+      "note": "Обработано строк (суммарно по шагам): 520071"
+    },
+    {
+      "batch_id": 13,
+      "mode": "DELTA",
+      "reload_days": 14,
+      "started_at": "2026-12-15 01:37:55.119000",
+      "finished_at": "2026-12-15 01:38:00.132000",
+      "status": "OK",
+      "duration_ms": 5013,
+      "note": "Обработано строк (суммарно по шагам): 148679"
+    }
+  ]
+}

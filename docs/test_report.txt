@@ -1,0 +1,30 @@
+Протокол автоматических тестов
+
+[PASS] Объекты схемы: все таблицы созданы - 18 таблиц
+[PASS] Объекты схемы: все процедуры созданы - 7 процедур
+[PASS] DQ: нет проваленных проверок CORRECTNESS/INTEGRITY - 0 FAIL
+[PASS] DQ: корректность 6/6 PASS, целостность 4/4 PASS - CORRECTNESS/PASS=6; INTEGRITY/PASS=4; SOURCE_PROFILE/INFO=1; SOURCE_PROFILE/PASS=1; SOURCE_PROFILE/WARN=4
+[PASS] Сверка «источник = ХД»: Заказы - 50005 = 50005
+[PASS] Сверка «источник = ХД»: Выручка - 273634077.00 = 273634077.00
+[PASS] Сверка «источник = ХД»: Задания - 150000 = 150000
+[PASS] Сверка «источник = ХД»: Отзывы - 15003 = 15003
+[PASS] Сверка «источник = ХД»: Сумма оценок - 45236 = 45236
+[PASS] Сверка «источник = ХД»: Проблемы - 10009 = 10009
+[PASS] SCD2: создана новая версия клиента - клиент CLI-1: версий 2, текущая CLI-1-V2
+[PASS] SCD2: старая версия закрыта датой изменения - valid_to=2026-12-20, is_current=False
+[PASS] SCD2: атрибут новой версии обновлён - phone=79990000000
+[PASS] SCD2: исторические заказы остались на старой версии - заказов на CLI-1-V1: 3 (было 3)
+[PASS] SCD2: тестовые изменения откатаны - rollback выполнен
+[PASS] Идемпотентность: DELTA-ETL №1 не изменил контрольные суммы
+[PASS] Идемпотентность: DELTA-ETL №2 не изменил контрольные суммы
+[PASS] DELTA-ETL обрабатывает меньше строк, чем FULL - stg.Orders=3204 из 50005
+[PASS] DELTA-ETL: оба запуска завершены со статусом OK - batch_id=10,11
+[PASS] Индексированные представления: 6 из 6 имеют уникальный кластерный индекс - vw_OrdersByServiceWeek; vw_OrdersByStatus; vw_ProblemsByWeekCategory; vw_ReviewsByServiceWeek; vw_TasksByExecutor; vw_TasksByExecutorWeek
+[PASS] Индексированное представление vw_OrdersByServiceWeek = факт - 50005 = 50005
+[PASS] Индексированное представление vw_OrdersByStatus = факт - 50005 = 50005
+[PASS] Индексированное представление vw_TasksByExecutorWeek = факт - 150000 = 150000
+[PASS] Индексированное представление vw_TasksByExecutor = факт - 150000 = 150000
+[PASS] Индексированное представление vw_ReviewsByServiceWeek = факт - 45236 = 45236
+[PASS] Индексированное представление vw_ProblemsByWeekCategory = факт - 10009 = 10009
+
+ИТОГО: 26 PASS, 0 FAIL
